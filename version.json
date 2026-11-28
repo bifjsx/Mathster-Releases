@@ -1,0 +1,16 @@
+{
+  "version": "2.5.0",
+  "versionCode": 250,
+  "releasedAt": "2026-11-28",
+  "force": false,
+  "apkSize": "5.16 MB",
+  "title": "Mathster v2.5.0 粉彩玻璃重构版正式推送",
+  "notes": [
+    "全新极浅粉彩弥散背景与半透明毛玻璃视觉重构",
+    "新增考试模式：严格参考考研数一/数二/数三 150 分真题命题逻辑",
+    "内置 15,453 道离线考研题库（兼容无答案原题温和提示）与数学键盘"
+  ],
+  "apkUrl": "https://github.com/bifjsx/Mathster-Releases/releases/download/v2.5.0/Mathster-v2.5.0.apk",
+  "mirrorApkUrl": "https://ghfast.top/https://github.com/bifjsx/Mathster-Releases/releases/download/v2.5.0/Mathster-v2.5.0.apk",
+  "releasePageUrl": "https://github.com/bifjsx/Mathster-Releases/releases/latest"
+}
